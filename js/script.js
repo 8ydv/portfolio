@@ -14,7 +14,7 @@ const LINKS = [
   { n: "Instagram", i: "instagram", u: "https://instagram.com/8ydv" },
   { n: "YouTube",   i: "youtube",   u: "https://youtube.com/@Medo-t8c" },
   { n: "TikTok",    i: "tiktok",    u: "https://tiktok.com/@iczer21" },
-  { n: "Ko-fi",     i: "kofi",      u: "https://www.paypal.com/paypalme/8ydv" },
+  { n: "Ko-fi",     i: "paypal",      u: "https://www.paypal.com/paypalme/8ydv" },
   { n: "Telegram",  i: "telegram",  u: "https://t.me/i8ydv" }
 ];
 
